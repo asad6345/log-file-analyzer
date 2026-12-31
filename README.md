@@ -14,7 +14,7 @@ See which pages Googlebot or Bingbot really crawls, using your server access log
 
 ## Install
 
-Requires Python 3.9 or later.
+Requires Python 3.9 or later. Automatic tests run on 3.13 and 3.14.
 
 ```bash
 git clone https://github.com/asad6345/log-file-analyzer.git
