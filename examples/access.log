@@ -1,0 +1,6 @@
+192.0.2.10 - - [01/Jan/2026:08:00:01 +0000] "GET / HTTP/1.1" 200 5120 "-" "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)"
+192.0.2.10 - - [01/Jan/2026:08:00:09 +0000] "GET /blog/technical-seo HTTP/1.1" 200 8120 "-" "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)"
+192.0.2.10 - - [01/Jan/2026:08:01:12 +0000] "GET /shop/shoes?color=red HTTP/1.1" 200 7020 "-" "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)"
+192.0.2.10 - - [02/Jan/2026:09:10:44 +0000] "GET /shop/old-shoes HTTP/1.1" 404 312 "-" "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)"
+192.0.2.44 - - [02/Jan/2026:09:12:00 +0000] "GET /blog/technical-seo HTTP/1.1" 200 8120 "https://example.com/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+192.0.2.77 - - [02/Jan/2026:10:00:00 +0000] "GET /blog/ HTTP/1.1" 301 0 "-" "Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm)"
